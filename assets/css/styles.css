@@ -1,0 +1,54 @@
+/* Hoja de estilos */
+
+body {
+    font-family: Arial, sans-serif;
+    /* Fuente estándar */
+    padding: 20px;
+    background-color: #f0f0f0;
+    /* Fondo gris claro suave */
+}
+
+.contenedor {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    max-width: 800px;
+    margin: 0 auto;
+    /* Centrar en pantalla */
+}
+
+h1 {
+    color: #333;
+}
+
+/* Estilos de los botones */
+button {
+    display: block;
+    /* Uno debajo del otro */
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #007bff;
+    /* Azul básico */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+    /* Azul más oscuro al pasar el mouse */
+}
+
+/* Área de resultados */
+#resultado {
+    background-color: #eee;
+    padding: 10px;
+    border: 1px solid #999;
+    min-height: 100px;
+    font-family: monospace;
+    /* Letra tipo consola */
+    white-space: pre-wrap;
+    /* Mantiene saltos de línea */
+}
